@@ -12,8 +12,8 @@ SITIO = {
     'marca_html': 'ANGLO<span>COLOMBIANO</span>', 'lema_corto': 'Colegio Cristiano · Santa Marta',
     'aviso_top': f'¡Inscripciones abiertas! Preescolar y Básica Primaria · WhatsApp <a href="{WA_INFO}">301 134 6868</a>',
     'nombre_noticias': 'Noticias del Anglo', 'nombre_galeria': 'Vida en el Anglo', 'ejemplo_clave': 'Anglo Santa Marta 2026',
-    'colores': '--azul:#1A5C99;--azul-osc:#16263F;--celeste:#2BA3D8;--naranja:#C9A24A;--cta-txt:#16263F;--oro-osc:#8A6A1F;--oro-suave:#FBF5E6;--verde:#1F8A4C;--fondo:#F6FAFD;--fondo2:#E6F2FA;--sup:#fff;--texto:#1C2B39;--suave:#5D6B78;--borde:#D9E4EE',
-    'css': '.marca span{color:#E6CF94}.marca img{border-radius:50%;background:#FBF5E6}.hero.foto>img.fondo{opacity:.28}',
+    'colores': '--azul:#1866B0;--azul-osc:#0B3A66;--celeste:#4A9BE8;--naranja:#4A9BE8;--cta-txt:#0B3A66;--oro-osc:#13599C;--oro-suave:#E8F1FA;--verde:#1F8A4C;--fondo:#F4F8FB;--fondo2:#E8F1FA;--sup:#fff;--texto:#1C2B39;--suave:#5D6B78;--borde:#D9E4EE',
+    'css': '.marca span{color:#A9D0F5}.marca img{border-radius:50%;background:#E8F1FA}.hero.foto>img.fondo{opacity:.28}',
     'imagenes': {
         'leon.png': '2024/09/cropped-cropped-Captura-de-pantalla-2024-04-04-024727-1.png',
         'leon-grande.png': '2024/09/Captura-de-pantalla-2024-04-04-024727.png',

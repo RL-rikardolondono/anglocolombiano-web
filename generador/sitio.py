@@ -87,12 +87,15 @@ INICIO = f'''<div class="hero foto"><img class="fondo" src="/img/grupo.jpg" alt=
 def hero(etq, titulo, texto=''):
     return f'<div class="hero"><div class="wrap"><span class="etq">{etq}</span><h1>{titulo}</h1>' + (f'<p>{texto}</p>' if texto else '') + '</div></div>'
 
-ASPIRANTES = {'ruta': 'aspirantes/index.html', 'titulo': 'Aspirantes · Colegio Anglocolombiano', 'descripcion': 'Inscripciones abiertas en el Colegio Cristiano Anglocolombiano, Santa Marta: preescolar y básica primaria.', 'activo': '/aspirantes/', 'cuerpo': hero('Aspirantes', '¡Inscripciones abiertas!', 'Preescolar y Básica Primaria en Santa Marta.') + f'''
+ADMISION_URL = 'https://colegio-ia.skynetgenesis.com/?admision=8D77F5E'
+
+ASPIRANTES = {'ruta': 'aspirantes/index.html', 'titulo': 'Aspirantes · Colegio Anglocolombiano', 'descripcion': 'Inscripciones abiertas en el Colegio Cristiano Anglocolombiano, Santa Marta: preescolar y básica primaria. Solicitud de admisión en línea.', 'activo': '/aspirantes/', 'cuerpo': hero('Aspirantes', '¡Inscripciones abiertas!', 'Preescolar y Básica Primaria en Santa Marta.') + f'''
 <section><div class="wrap"><div class="foto-texto"><div><h2>¿Cómo inscribirse?</h2>
-<ol style="padding-left:20px"><li>Escríbanos por WhatsApp o al correo para recibir la información de costos y cupos.</li><li>Agende una visita para conocer el colegio.</li><li>Presente los documentos de inscripción.</li><li>¡Bienvenido a la familia Anglo!</li></ol>
+<ol style="padding-left:20px;line-height:1.7"><li><strong>Llene la solicitud de admisión en línea.</strong> Cree su cuenta con su correo y complete los datos del niño o la niña. Puede hacerlo desde el celular.</li><li><strong>El colegio revisa su solicitud</strong> y lo contacta para la entrevista y la visita.</li><li><strong>Admisión y matrícula.</strong> Con su misma cuenta verá en qué va su solicitud; al matricular se firman el contrato y el pagaré.</li><li>¡Bienvenido a la familia Anglo!</li></ol>
+<div class="btns"><a class="btn b-ac" href="{ADMISION_URL}" target="_blank" rel="noopener">Llenar solicitud de admisión en línea</a></div>
+<p style="margin-top:14px">¿Tiene preguntas sobre cupos o costos? Escríbanos.</p>
 <div class="btns"><a class="btn b-wa" href="{WA_INFO}">Escribir por WhatsApp</a><a class="btn b-az" href="mailto:anglo@anglocolombiano.com?subject=Inscripciones">Enviar correo</a></div></div>
-<img src="/img/salida.jpg" alt="Estudiantes del Anglocolombiano" loading="lazy"></div></div></section>
-<section class="alt"><div class="wrap"><h2>Documentos de inscripción y matrícula</h2><ul class="docs" data-carpeta="matriculas"></ul></div></section>'''}
+<img src="/img/grupo.jpg" alt="Estudiantes del Anglocolombiano frente al mural del mundo marino" loading="lazy" style="object-fit:cover"></div></div></section>'''}
 
 OFERTA = {'ruta': 'oferta-academica/index.html', 'titulo': 'Oferta académica · Colegio Anglocolombiano', 'descripcion': 'Preescolar y Básica Primaria con valores cristianos en Santa Marta.', 'activo': '/oferta-academica/', 'cuerpo': hero('Oferta académica', 'Preescolar y Básica Primaria', 'Educa al niño en Su Camino, cuando sea mayor no se apartará de Él.') + '''
 <section id="preescolar"><div class="wrap"><div class="foto-texto"><div><span class="etq">Preescolar</span><h2>El primer paso hacia un futuro brillante</h2>

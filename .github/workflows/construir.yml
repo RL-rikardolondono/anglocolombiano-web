@@ -18,7 +18,7 @@ jobs:
           curl -fsSL $P/admin/index.html -o generador/panel.html
           curl -fsSL $P/admin/acceso.js -o generador/acceso.js
           curl -fsSL $P/contenido.js -o generador/contenido.js
-          curl -fsSL $P/docs.js -o generador/docs.js
+          cp docs.js generador/docs.js   # docs.js propio del Anglo (con el enlace de la Biblioteca)
       - name: Construir
         run: |
           pip install pillow

@@ -1,5 +1,5 @@
 # Contenido de www.anglocolombiano.com (Colegio Cristiano Anglocolombiano). Lo usa generador/build.py.
-WA = '573011346868'
+WA = '573018192121'
 RAIZ = 'https://anglocolombiano.com'   # se queda en SiteGround solo para el campus virtual (Moodle)
 CAMPUS = f'{RAIZ}/campusvirtualanglo/login/index.php'
 COLEGIO_IA = 'https://colegio-ia.skynetgenesis.com/'
@@ -10,7 +10,7 @@ SITIO = {
     'dominio': 'www.anglocolombiano.com', 'dominio_raiz': 'anglocolombiano.com', 'whatsapp': WA,
     'logo': 'leon.png', 'icono': 'leon.png', 'og': 'grupo.jpg',
     'marca_html': 'ANGLO<span>COLOMBIANO</span>', 'lema_corto': 'Colegio Cristiano · Santa Marta',
-    'aviso_top': f'¡Inscripciones abiertas! Preescolar y Básica Primaria · WhatsApp <a href="{WA_INFO}">301 134 6868</a>',
+    'aviso_top': f'¡Inscripciones abiertas! Preescolar y Básica Primaria · WhatsApp <a href="{WA_INFO}">301 819 2121</a>',
     'nombre_noticias': 'Noticias del Anglo', 'nombre_galeria': 'Vida en el Anglo', 'ejemplo_clave': 'Anglo Santa Marta 2026',
     'colores': '--azul:#1866B0;--azul-osc:#0B3A66;--celeste:#4A9BE8;--naranja:#4A9BE8;--cta-txt:#0B3A66;--oro-osc:#13599C;--oro-suave:#E8F1FA;--verde:#1F8A4C;--fondo:#F4F8FB;--fondo2:#E8F1FA;--sup:#fff;--texto:#1C2B39;--suave:#5D6B78;--borde:#D9E4EE',
     'css': '.marca span{color:#A9D0F5}.marca img{border-radius:50%;background:#E8F1FA}.hero.foto>img.fondo{opacity:.28}',
@@ -42,7 +42,7 @@ SITIO = {
     ],
     'pie': [
         ('Colegio Cristiano Anglocolombiano', 'Preescolar y Básica Primaria.<br>Educa al niño en Su Camino, cuando sea mayor no se apartará de Él.'),
-        ('Contacto', f'Calle 11 D No. 22-90<br>Santa Marta, Magdalena<br>WhatsApp: <a href="https://wa.me/{WA}">301 134 6868</a><br>Correo: <a href="mailto:anglo@anglocolombiano.com">anglo@anglocolombiano.com</a>'),
+        ('Contacto', f'Calle 11 D No. 22-90<br>Santa Marta, Magdalena<br>WhatsApp: <a href="https://wa.me/{WA}">301 819 2121</a><br>Correo: <a href="mailto:anglo@anglocolombiano.com">anglo@anglocolombiano.com</a>'),
         ('Enlaces', '<ul><li><a href="/aspirantes/">Aspirantes</a></li><li><a href="/oferta-academica/">Oferta académica</a></li><li><a href="/matriculas/">Matrículas</a></li><li><a href="/noticias/">Noticias y eventos</a></li><li><a href="/funcionarios/">Funcionarios</a></li></ul>'),
         ('Plataformas', f'<ul><li><a href="{CAMPUS}">Campus virtual</a></li><li><a href="{COLEGIO_IA}" target="_blank" rel="noopener">Colegio-IA</a></li></ul>'),
     ],
@@ -76,10 +76,10 @@ INICIO = f'''<div class="hero foto"><img class="fondo" src="/img/grupo.jpg" alt=
 <p style="margin-top:14px"><a class="mas" href="/noticias/">Ver todas las noticias →</a></p></div>
 <aside><div class="box"><h2 style="font-size:1.4rem">Eventos</h2><div data-bloque="eventos"><p style="color:var(--suave)">Pronto anunciaremos nuevos eventos.</p></div></div></aside></div></div></section>
 <section class="alt"><div class="wrap"><h2>Vida en el Anglo</h2><p class="sub-t">Nuestros niños y niñas aprendiendo, jugando y celebrando.</p><div class="galeria" data-bloque="galeria"></div></div></section>
-<div class="franja"><div class="wrap"><div><h2>¡Inscripciones abiertas!</h2><p>Escríbanos y le contamos todo sobre el proceso de inscripción.</p></div><a class="btn b-ac" href="{WA_INFO}">WhatsApp 301 134 6868</a></div></div>
+<div class="franja"><div class="wrap"><div><h2>¡Inscripciones abiertas!</h2><p>Escríbanos y le contamos todo sobre el proceso de inscripción.</p></div><a class="btn b-ac" href="{WA_INFO}">WhatsApp 301 819 2121</a></div></div>
 <section id="contacto"><div class="wrap"><h2>Contacto</h2><div class="contacto-grid">
 <div class="box"><h3>Dirección</h3><p style="margin:0">Calle 11 D No. 22-90<br>Santa Marta, Magdalena</p><p style="margin:8px 0 0"><a class="mas" href="https://www.google.com/maps/search/?api=1&query=Calle+11D+22-90+Santa+Marta" target="_blank" rel="noopener">Ver en el mapa →</a></p></div>
-<div class="box"><h3>Teléfono y WhatsApp</h3><p style="margin:0"><a href="tel:3011346868">301 134 6868</a></p></div>
+<div class="box"><h3>Teléfono y WhatsApp</h3><p style="margin:0"><a href="tel:3018192121">301 819 2121</a></p></div>
 <div class="box"><h3>Correo</h3><p style="margin:0"><a href="mailto:anglo@anglocolombiano.com">anglo@anglocolombiano.com</a></p></div>
 </div></div></section>
 '''
@@ -110,7 +110,7 @@ MATRICULAS = {'ruta': 'matriculas/index.html', 'titulo': 'Matrículas · Colegio
 <h3 style="margin-top:24px">Circulares a las familias</h3><ul class="docs" data-carpeta="circulares"></ul>
 <h3 style="margin-top:24px">Documentos institucionales</h3><ul class="docs" data-carpeta="institucional"></ul></div>
 <aside><div class="box"><h3>Plataforma de las familias</h3><p>Calificaciones, comunicados, estado de cuenta y más en la plataforma del colegio.</p><div class="btns"><a class="btn b-az" href="{COLEGIO_IA}" target="_blank" rel="noopener">Entrar a Colegio-IA</a></div></div>
-<div class="box"><h3>¿Dudas?</h3><p>Escríbanos por WhatsApp.</p><div class="btns"><a class="btn b-wa" href="https://wa.me/{WA}">301 134 6868</a></div></div></aside></div></div></section>'''}
+<div class="box"><h3>¿Dudas?</h3><p>Escríbanos por WhatsApp.</p><div class="btns"><a class="btn b-wa" href="https://wa.me/{WA}">301 819 2121</a></div></div></aside></div></div></section>'''}
 
 ARTE = {'ruta': 'arte-para-sonar-expresiones-de-la-infancia/index.html', 'titulo': 'Arte para Soñar: Expresiones de la Infancia · Colegio Anglocolombiano', 'descripcion': 'Exposición de 48 obras creadas por niños y niñas del Colegio Anglocolombiano, con la Fundación Reina Elizabeth ONG.', 'cuerpo': hero('Proyectos y eventos', 'Arte para Soñar: Expresiones de la Infancia') + '''
 <section><div class="wrap"><div class="migas"><a href="/">Inicio</a> › <a href="/noticias/">Proyectos y eventos</a> › Arte para Soñar</div><div class="articulo">

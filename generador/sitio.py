@@ -35,6 +35,7 @@ SITIO = {
         ('Oferta académica', '/oferta-academica/'),
         ('Matrículas', '/matriculas/'),
         ('Proyectos y eventos', [('Arte para Soñar: Expresiones de la Infancia', '/arte-para-sonar-expresiones-de-la-infancia/'), ('Noticias y eventos', '/noticias/')]),
+        ('Redes', '/redes/'),
         ('Campus virtual', CAMPUS),
         ('Funcionarios', [('Agenda-IA', 'https://agenda-ia.skynetgenesis.com/', 'Agenda de trabajo y tareas'), ('Colegio-IA', COLEGIO_IA, 'Plataforma académica del colegio'),
                           ('Facturación SIIGO', 'https://siigonube.siigo.com/#/dashboard/1055'),
@@ -43,7 +44,7 @@ SITIO = {
     'pie': [
         ('Colegio Cristiano Anglocolombiano', 'Preescolar y Básica Primaria.<br>Educa al niño en Su Camino, cuando sea mayor no se apartará de Él.'),
         ('Contacto', f'Calle 11 D No. 22-90<br>Santa Marta, Magdalena<br>WhatsApp: <a href="https://wa.me/{WA}">301 819 2121</a><br>Correo: <a href="mailto:anglo@anglocolombiano.com">anglo@anglocolombiano.com</a>'),
-        ('Enlaces', '<ul><li><a href="/aspirantes/">Aspirantes</a></li><li><a href="/oferta-academica/">Oferta académica</a></li><li><a href="/matriculas/">Matrículas</a></li><li><a href="/noticias/">Noticias y eventos</a></li><li><a href="/funcionarios/">Funcionarios</a></li></ul>'),
+        ('Enlaces', '<ul><li><a href="/aspirantes/">Aspirantes</a></li><li><a href="/oferta-academica/">Oferta académica</a></li><li><a href="/matriculas/">Matrículas</a></li><li><a href="/noticias/">Noticias y eventos</a></li><li><a href="/redes/">Redes sociales</a></li><li><a href="/funcionarios/">Funcionarios</a></li></ul>'),
         ('Plataformas', f'<ul><li><a href="{CAMPUS}">Campus virtual</a></li><li><a href="{COLEGIO_IA}" target="_blank" rel="noopener">Colegio-IA</a></li></ul>'),
     ],
     'contenido_inicial': {
@@ -52,6 +53,21 @@ SITIO = {
         'galeria': [{'foto': '/img/' + f, 'texto': t} for f, t in [('grupo.jpg', 'Nuestros estudiantes'), ('mundo-marino.jpg', 'Mundo Marino'), ('navidad.jpg', 'Celebración de Navidad'), ('baile.jpg', 'Presentaciones'), ('salida.jpg', 'Salidas pedagógicas'), ('circo.jpg', 'Día del circo'), ('cancha.jpg', 'Nuestra cancha'), ('arte-1.jpg', 'Arte para Soñar'), ('revista.jpg', 'Revista Colegios y Jardines')]],
     },
 }
+
+# Redes sociales del colegio (14 dic 2026)
+FB = 'https://www.facebook.com/colegioanglocolombiano'
+IG = 'https://www.instagram.com/anglocolombiano/'
+TT = 'https://www.tiktok.com/@colegioanglocolombiano'
+SF = 'https://skyfanz.com/@anglocolombiano'
+FB_PLUGIN = 'https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fcolegioanglocolombiano&tabs=timeline&width=500&height=700&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=false'
+REDES_TARJ = f'''<div class="accesos">
+<a class="acceso" href="{FB}" target="_blank" rel="noopener"><span class="ico" style="background:#1877F2;color:#fff">f</span><span><b>Facebook</b><small>Colegio Anglocolombiano</small></span></a>
+<a class="acceso" href="{IG}" target="_blank" rel="noopener"><span class="ico" style="background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF);color:#fff">IG</span><span><b>Instagram</b><small>@anglocolombiano</small></span></a>
+<a class="acceso" href="{TT}" target="_blank" rel="noopener"><span class="ico" style="background:#111;color:#fff">TT</span><span><b>TikTok</b><small>@colegioanglocolombiano</small></span></a>
+<a class="acceso" href="{SF}" target="_blank" rel="noopener"><span class="ico" style="background:linear-gradient(135deg,#4A9BE8,#0B508B);color:#fff">SF</span><span><b>SkyFanz</b><small>@anglocolombiano</small></span></a>
+<a class="acceso" href="https://wa.me/{WA}" target="_blank" rel="noopener"><span class="ico" style="background:#25D366;color:#fff">WA</span><span><b>WhatsApp</b><small>301 819 2121</small></span></a>
+</div>'''
+
 
 INICIO = f'''<div class="hero foto"><img class="fondo" src="/img/grupo.jpg" alt=""><div class="wrap">
 <span class="etq">Santa Marta · Preescolar y Básica Primaria</span><h1>Colegio Cristiano Anglocolombiano</h1>
@@ -75,8 +91,10 @@ INICIO = f'''<div class="hero foto"><img class="fondo" src="/img/grupo.jpg" alt=
 <section><div class="wrap"><div class="dos"><div><h2>Noticias del Anglo</h2><div class="grid" data-bloque="noticias-inicio"></div>
 <p style="margin-top:14px"><a class="mas" href="/noticias/">Ver todas las noticias →</a></p></div>
 <aside><div class="box"><h2 style="font-size:1.4rem">Eventos</h2><div data-bloque="eventos"><p style="color:var(--suave)">Pronto anunciaremos nuevos eventos.</p></div></div></aside></div></div></section>
+<section><div class="wrap"><span class="etq">14 de noviembre de 2026</span><h2>Así vivimos el 14 de noviembre</h2><p class="sub-t">Anglo Jurásico, exposiciones, taekwondo y música. <a class="mas" href="{FB}" target="_blank" rel="noopener">Ver más fotos y videos en Facebook →</a></p><div class="galeria"><a href="/img/nov14-01.jpg" target="_blank" rel="noopener"><img src="/img/nov14-01.jpg" alt="Taekwondo Anglo" loading="lazy" title="Taekwondo Anglo"></a><a href="/img/nov14-02.jpg" target="_blank" rel="noopener"><img src="/img/nov14-02.jpg" alt="Compartir con los profesores" loading="lazy" title="Compartir con los profesores"></a><a href="/img/nov14-03.jpg" target="_blank" rel="noopener"><img src="/img/nov14-03.jpg" alt="Taekwondo: entrega de diplomas" loading="lazy" title="Taekwondo: entrega de diplomas"></a><a href="/img/nov14-04.jpg" target="_blank" rel="noopener"><img src="/img/nov14-04.jpg" alt="Taekwondo: nuevos cinturones" loading="lazy" title="Taekwondo: nuevos cinturones"></a><a href="/img/nov14-05.jpg" target="_blank" rel="noopener"><img src="/img/nov14-05.jpg" alt="Escuela Musical Anglo" loading="lazy" title="Escuela Musical Anglo"></a><a href="/img/nov14-06.jpg" target="_blank" rel="noopener"><img src="/img/nov14-06.jpg" alt="Anglo Jurásico: excavación de fósiles" loading="lazy" title="Anglo Jurásico: excavación de fósiles"></a><a href="/img/nov14-07.jpg" target="_blank" rel="noopener"><img src="/img/nov14-07.jpg" alt="Anglo Jurásico" loading="lazy" title="Anglo Jurásico"></a><a href="/img/nov14-08.jpg" target="_blank" rel="noopener"><img src="/img/nov14-08.jpg" alt="Anglo Jurásico" loading="lazy" title="Anglo Jurásico"></a><a href="/img/nov14-09.jpg" target="_blank" rel="noopener"><img src="/img/nov14-09.jpg" alt="Anglo Jurásico" loading="lazy" title="Anglo Jurásico"></a><a href="/img/nov14-10.jpg" target="_blank" rel="noopener"><img src="/img/nov14-10.jpg" alt="Anglo Jurásico" loading="lazy" title="Anglo Jurásico"></a><a href="/img/nov14-11.jpg" target="_blank" rel="noopener"><img src="/img/nov14-11.jpg" alt="Exposiciones de los estudiantes" loading="lazy" title="Exposiciones de los estudiantes"></a><a href="/img/nov14-12.jpg" target="_blank" rel="noopener"><img src="/img/nov14-12.jpg" alt="Exposiciones de los estudiantes" loading="lazy" title="Exposiciones de los estudiantes"></a></div></div></section>
 <section class="alt"><div class="wrap"><h2>Vida en el Anglo</h2><p class="sub-t">Nuestros niños y niñas aprendiendo, jugando y celebrando.</p><div class="galeria" data-bloque="galeria"></div></div></section>
 <div class="franja"><div class="wrap"><div><h2>¡Inscripciones abiertas!</h2><p>Escríbanos y le contamos todo sobre el proceso de inscripción.</p></div><a class="btn b-ac" href="{WA_INFO}">WhatsApp 301 819 2121</a></div></div>
+<section class="alt"><div class="wrap"><h2>Síganos en redes</h2><p class="sub-t">Fotos, videos y noticias del Anglo. <a class="mas" href="/redes/">Ver todo →</a></p>{REDES_TARJ}</div></section>
 <section id="contacto"><div class="wrap"><h2>Contacto</h2><div class="contacto-grid">
 <div class="box"><h3>Dirección</h3><p style="margin:0">Calle 11 D No. 22-90<br>Santa Marta, Magdalena</p><p style="margin:8px 0 0"><a class="mas" href="https://www.google.com/maps/search/?api=1&query=Calle+11D+22-90+Santa+Marta" target="_blank" rel="noopener">Ver en el mapa →</a></p></div>
 <div class="box"><h3>Teléfono y WhatsApp</h3><p style="margin:0"><a href="tel:3018192121">301 819 2121</a></p></div>
@@ -126,6 +144,18 @@ NOTICIAS = {'ruta': 'noticias/index.html', 'titulo': 'Noticias y eventos · Cole
 <section><div class="wrap"><div class="dos"><div data-bloque="noticias-todas"></div><aside><div class="box"><h2 style="font-size:1.4rem">Eventos</h2><div data-bloque="eventos"><p style="color:var(--suave)">Pronto anunciaremos nuevos eventos.</p></div></div></aside></div></div></section>
 <section id="videos" class="alt"><div class="wrap"><h2>Videos</h2><div class="videos" data-bloque="videos-todos"></div></div></section>'''}
 
+REDES = {'ruta': 'redes/index.html', 'titulo': 'Redes sociales · Colegio Anglocolombiano', 'descripcion': 'Facebook, Instagram, TikTok y SkyFanz del Colegio Cristiano Anglocolombiano: fotos, videos y noticias de la vida en el Anglo.', 'activo': '/redes/',
+  'cuerpo': hero('Síganos', 'Redes sociales', 'Fotos, videos y noticias de la vida en el Anglo.') + f'''
+<section><div class="wrap">{REDES_TARJ}</div></section>
+<section class="alt"><div class="wrap"><div class="dos"><div><h2>Facebook</h2><p class="sub-t">Lo más reciente del colegio.</p>
+<div class="box"><p>Fotos, videos y álbumes de las actividades del colegio: exposiciones, Anglo Jurásico, taekwondo, música y más.</p><div class="btns"><a class="btn b-az" href="{FB}" target="_blank" rel="noopener">Ver el Facebook del colegio</a></div></div>
+</div>
+<div><h2>TikTok</h2><p class="sub-t">Nuestros videos.</p>
+<blockquote class="tiktok-embed" cite="{TT}" data-unique-id="colegioanglocolombiano" data-embed-type="creator" style="max-width:780px;min-width:288px"><section><a target="_blank" rel="noopener" href="{TT}">@colegioanglocolombiano</a></section></blockquote>
+<script async src="https://www.tiktok.com/embed.js"></script>
+<div class="box" style="margin-top:18px"><h3>Instagram</h3><p>Fotos del día a día en el Anglo.</p><div class="btns"><a class="btn b-az" href="{IG}" target="_blank" rel="noopener">Ver @anglocolombiano</a></div></div>
+</div></div></div></section>'''}
+
 HERR = [m for m in SITIO['menu'] if m[0] == 'Funcionarios'][0][1][:-1]
 def funcionarios():
     t = ''
@@ -138,5 +168,5 @@ def funcionarios():
 
 PAGINAS = [
     {'ruta': 'index.html', 'titulo': 'Colegio Cristiano Anglocolombiano · Preescolar y Básica Primaria en Santa Marta', 'descripcion': 'Colegio Cristiano Anglocolombiano en Santa Marta: preescolar y básica primaria con valores cristianos. ¡Inscripciones abiertas!', 'cuerpo': INICIO, 'activo': '/'},
-    ASPIRANTES, OFERTA, MATRICULAS, ARTE, NOTICIAS, funcionarios(),
+    ASPIRANTES, OFERTA, MATRICULAS, ARTE, NOTICIAS, REDES, funcionarios(),
 ]

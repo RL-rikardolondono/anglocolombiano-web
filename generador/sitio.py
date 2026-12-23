@@ -1,7 +1,7 @@
 # Contenido de www.anglocolombiano.com (Colegio Cristiano Anglocolombiano). Lo usa generador/build.py.
 WA = '573018192121'
 RAIZ = 'https://anglocolombiano.com'   # se queda en SiteGround solo para el campus virtual (Moodle)
-CAMPUS = f'{RAIZ}/campusvirtualanglo/login/index.php'
+CAMPUS = 'https://colegio-ia.skynetgenesis.com/'   # 22 dic 2026: el campus virtual ahora es el de Colegio-IA (el Moodle viejo se retira)
 COLEGIO_IA = 'https://colegio-ia.skynetgenesis.com/'
 WA_INFO = f'https://wa.me/{WA}?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20inscripciones%20en%20el%20Anglocolombiano'
 
@@ -26,8 +26,8 @@ SITIO = {
         'mundo-marino.jpg': '2024/09/images-6.jpeg',
     },
     'carpetas_documentos': {'matriculas': 'Matrículas e inscripciones', 'circulares': 'Circulares a las familias', 'institucional': 'Documentos institucionales (PEI, manual de convivencia)'},
-    'carpetas_en_siteground': ['campusvirtualanglo'],
-    'redirecciones': {'/our-clinic/': '/', '/home/': '/', '/category/sin-categoria/': '/noticias/', '/wp-admin/': '/admin/', '/wp-login.php': '/admin/'},
+    'carpetas_en_siteground': [],
+    'redirecciones': {'/campusvirtualanglo/': COLEGIO_IA, '/campusvirtualanglo/login/index.php': COLEGIO_IA, '/our-clinic/': '/', '/home/': '/', '/category/sin-categoria/': '/noticias/', '/wp-admin/': '/admin/', '/wp-login.php': '/admin/'},
     'menu_derecha': 'Funcionarios',
     'menu': [
         ('Inicio', '/'),
@@ -38,14 +38,13 @@ SITIO = {
         ('Redes', '/redes/'),
         ('Campus virtual', CAMPUS),
         ('Funcionarios', [('Agenda-IA', 'https://agenda-ia.skynetgenesis.com/', 'Agenda de trabajo y tareas'), ('Colegio-IA', COLEGIO_IA, 'Plataforma académica del colegio'),
-                          ('Facturación SIIGO', 'https://siigonube.siigo.com/#/dashboard/1055'),
-                          ('Campus virtual (administración)', f'{RAIZ}/campusvirtualanglo/admin'), ('Ver todas las herramientas', '/funcionarios/')]),
+                          ('Facturación SIIGO', 'https://siigonube.siigo.com/#/dashboard/1055'), ('Ver todas las herramientas', '/funcionarios/')]),
     ],
     'pie': [
         ('Colegio Cristiano Anglocolombiano', 'Preescolar y Básica Primaria.<br>Educa al niño en Su Camino, cuando sea mayor no se apartará de Él.'),
         ('Contacto', f'Calle 11 D No. 22-90<br>Santa Marta, Magdalena<br>WhatsApp: <a href="https://wa.me/{WA}">301 819 2121</a><br>Correo: <a href="mailto:anglo@anglocolombiano.com">anglo@anglocolombiano.com</a>'),
         ('Enlaces', '<ul><li><a href="/aspirantes/">Aspirantes</a></li><li><a href="/oferta-academica/">Oferta académica</a></li><li><a href="/matriculas/">Matrículas</a></li><li><a href="/noticias/">Noticias y eventos</a></li><li><a href="/redes/">Redes sociales</a></li><li><a href="/funcionarios/">Funcionarios</a></li></ul>'),
-        ('Plataformas', f'<ul><li><a href="{CAMPUS}">Campus virtual</a></li><li><a href="{COLEGIO_IA}" target="_blank" rel="noopener">Colegio-IA</a></li></ul>'),
+        ('Plataformas', f'<ul><li><a href="{COLEGIO_IA}" target="_blank" rel="noopener">Campus virtual y plataforma Colegio-IA</a></li></ul>'),
     ],
     'contenido_inicial': {
         'noticias': [{'id': 'arte-para-sonar', 'fecha': '2022-06-04', 'titulo': 'Arte para Soñar: Expresiones de la Infancia', 'texto': 'En 2022, la Fundación Reina Elizabeth ONG desarrolló una experiencia piloto de circulación artística para primeras infancias en alianza con el Colegio Anglocolombiano. La exposición reunió 48 obras creadas por niños y niñas entre 6 y 10 años.', 'foto': '/img/arte-collage.jpg', 'enlace': '/arte-para-sonar-expresiones-de-la-infancia/', 'textoEnlace': 'Ver el proyecto', 'video': ''}],

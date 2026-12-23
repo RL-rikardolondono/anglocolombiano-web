@@ -36,7 +36,7 @@ SITIO = {
         ('Matrículas', '/matriculas/'),
         ('Proyectos y eventos', [('Arte para Soñar: Expresiones de la Infancia', '/arte-para-sonar-expresiones-de-la-infancia/'), ('Noticias y eventos', '/noticias/')]),
         ('Redes', '/redes/'),
-        ('Campus virtual', CAMPUS),
+        ('Akademy', CAMPUS),
         ('Funcionarios', [('Agenda-IA', 'https://agenda-ia.skynetgenesis.com/', 'Agenda de trabajo y tareas'), ('Colegio-IA', COLEGIO_IA, 'Plataforma académica del colegio'),
                           ('Facturación SIIGO', 'https://siigonube.siigo.com/#/dashboard/1055'), ('Ver todas las herramientas', '/funcionarios/')]),
     ],
@@ -44,7 +44,7 @@ SITIO = {
         ('Colegio Cristiano Anglocolombiano', 'Preescolar y Básica Primaria.<br>Educa al niño en Su Camino, cuando sea mayor no se apartará de Él.'),
         ('Contacto', f'Calle 11 D No. 22-90<br>Santa Marta, Magdalena<br>WhatsApp: <a href="https://wa.me/{WA}">301 819 2121</a><br>Correo: <a href="mailto:anglo@anglocolombiano.com">anglo@anglocolombiano.com</a>'),
         ('Enlaces', '<ul><li><a href="/aspirantes/">Aspirantes</a></li><li><a href="/oferta-academica/">Oferta académica</a></li><li><a href="/matriculas/">Matrículas</a></li><li><a href="/noticias/">Noticias y eventos</a></li><li><a href="/redes/">Redes sociales</a></li><li><a href="/funcionarios/">Funcionarios</a></li></ul>'),
-        ('Plataformas', f'<ul><li><a href="{COLEGIO_IA}" target="_blank" rel="noopener">Campus virtual y plataforma Colegio-IA</a></li></ul>'),
+        ('Plataformas', f'<ul><li><a href="{COLEGIO_IA}" target="_blank" rel="noopener">Akademy (campus virtual)</a></li></ul>'),
     ],
     'contenido_inicial': {
         'noticias': [{'id': 'arte-para-sonar', 'fecha': '2022-06-04', 'titulo': 'Arte para Soñar: Expresiones de la Infancia', 'texto': 'En 2022, la Fundación Reina Elizabeth ONG desarrolló una experiencia piloto de circulación artística para primeras infancias en alianza con el Colegio Anglocolombiano. La exposición reunió 48 obras creadas por niños y niñas entre 6 y 10 años.', 'foto': '/img/arte-collage.jpg', 'enlace': '/arte-para-sonar-expresiones-de-la-infancia/', 'textoEnlace': 'Ver el proyecto', 'video': ''}],
@@ -71,7 +71,7 @@ REDES_TARJ = f'''<div class="accesos">
 INICIO = f'''<div class="hero foto"><img class="fondo" src="/img/grupo.jpg" alt=""><div class="wrap">
 <span class="etq">Santa Marta · Preescolar y Básica Primaria</span><h1>Colegio Cristiano Anglocolombiano</h1>
 <p>Educa al niño en Su Camino, cuando sea mayor no se apartará de Él. Educación con valores cristianos para una sociedad más justa e incluyente.</p>
-<div class="btns"><a class="btn b-ac" href="/aspirantes/">Inscripciones abiertas</a><a class="btn b-bl" href="{CAMPUS}">Ir al Campus Virtual</a></div></div></div>
+<div class="btns"><a class="btn b-ac" href="/aspirantes/">Inscripciones abiertas</a><a class="btn b-bl" href="{CAMPUS}">Ir a Akademy</a></div></div></div>
 <div class="wrap"><div class="cifras">
 <div class="cifra"><b>Preescolar</b><span>El primer paso hacia un futuro brillante</span></div>
 <div class="cifra"><b>Básica Primaria</b><span>El trampolín hacia el éxito académico y personal</span></div>

@@ -37,6 +37,8 @@ SITIO = {
         ('Proyectos y eventos', [('Arte para Soñar: Expresiones de la Infancia', '/arte-para-sonar-expresiones-de-la-infancia/'), ('Noticias y eventos', '/noticias/')]),
         ('Redes', '/redes/'),
         ('Akademy', CAMPUS),
+        ('Administrativo', [('Documentos administrativos', '/administrativo/', 'Privado · contraseña del panel'), ('Manual de marca', '/administrativo/#manual', 'Privado · logos, colores, letras y textos'),
+                            ('Dashboard Control', 'https://colegio-ia.skynetgenesis.com/', 'El estado del Colegio, en Colegio-IA')]),
         ('Funcionarios', [('Agenda-IA', 'https://agenda-ia.skynetgenesis.com/', 'Agenda de trabajo y tareas'), ('Colegio-IA', COLEGIO_IA, 'Plataforma académica del colegio'),
                           ('Facturación SIIGO', 'https://siigonube.siigo.com/#/dashboard/1055'), ('Ver todas las herramientas', '/funcionarios/')]),
     ],
